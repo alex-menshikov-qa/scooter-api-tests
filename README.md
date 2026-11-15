@@ -1,5 +1,7 @@
 # Scooter API Tests
 
+> **Moved.** These tests now run against my own test stand, [space-shuttle-qa-stand](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand), in `tests/api/`. This repository is archived and kept for history.
+
 API test automation project for a courier and order management service.
 
 The project demonstrates REST API testing with Python, pytest, Requests, and Allure: positive and negative paths, status-code and response-body checks, parametrized cases, shared fixtures, and documented discrepancies between the API documentation and the API's actual behavior.
